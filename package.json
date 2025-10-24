@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "dev:h5": "uni - cli - service dev:h5",
+    "build:h5": "uni - cli - service build:h5"
+  }
+}
